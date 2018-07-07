@@ -4,13 +4,14 @@
 
 ## 문서 목차
 
-1.  [POST `/users/login/`]()
-2.  [POST `/users/`]()
-3.  [GET `/users/`]()
-4.  [GET `/users/<uuid>/`]()
-5.  [POST `/users/forgot/`]()
-6.  [PUT `/users/`]()
-7.  [DELETE `/users/`]()
+1.  [POST `/users/login/`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#post-userslogin)
+2.  [POST `/users/`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#post-users)
+3.  [GET `/users/`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#get-users-)
+4.  [GET `/users/<uuid>/`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#get-usersuuid-)
+5.  [PUT `/users/<uuid>/`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#put-usersuuid-)
+6.  [DELETE `/users/<uuid>`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#delete-usersuuid-)
+7.  [POST `/users/validate/email/`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#post-usersvalidateemail)
+8.  [POST `/users/validate/username/`](https://github.com/PartyGwam/api/wiki/User-API-%EB%AC%B8%EC%84%9C#post-usersvalidateusername)
 
 `*` 표시가 붙은 URL 은 인증 헤더 필요!
 
@@ -274,7 +275,7 @@ HTTP 201 코드는 데이터가 생성되었음(created) 을 의미함
 
 ```json
 {
-	"email": "sample@gmail.com"
+    "email": "sample@gmail.com"
 }
 ```
 
