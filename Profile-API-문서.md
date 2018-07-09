@@ -113,12 +113,33 @@
 
 ### Request Format
 
-(WIP)
+만약 프로필 사진 업로드 시, **`multipart/form-data` 형식의 파일 업로드 요청을 보낼 것!**  
+닉네임만 바꾸는 경우, `application/json` 요청을 보내도 무방.
+
+닉네임의 경우 `username` 키, 프로필 사진의 경우 `profile_picture` 키를 활용하면 됨.  
 
 ### Response Format - Success
 
-(WIP)
+프로필 정보 수정에 성공하면 다음의 데이터와 함께 200 응답을 리턴.
+
+```json
+{
+    "success": true,
+    "result": {
+        "username": "개발자",
+        "profile_picture": "http://127.0.0.1:8000/media/profile_pictures/picture_W2hV6AE.jpg"
+    },
+    "message": null
+}
+```
 
 ### Response Format - Failure
 
-(WIP)
+정보 수정에 실패하면 실패 사유와 함께 4xx 응답을 리턴:
+- 400 : 프로필 사진에 지원되지 않는 파일 포맷을 업로드한 경우
+- 401 : 인증 토큰이 없는 경우
+- 403 : 수정 권한이 없는 경우 (본인의 프로필만 수정 가능)
+
+### Miscellaneous
+
+프로필 사진 조회가 필요한 경우 **`profile_picture` 에 담긴 URL로 GET 요청을 보내면 됨!**
