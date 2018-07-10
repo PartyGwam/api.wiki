@@ -5,8 +5,8 @@
 ## 문서 목차
 
 1.  [GET `/profiles/`]()
-2.  [GET `/profiles/<uuid>`]()
-3.  [PUT `/profiles/`]()
+2.  [GET `/profiles/<username>/`]()
+3.  [PUT `/profiles/<username>/`]()
 
 상기 URL로 보내는 모든 요청은 **인증 헤더(`Authorization`) 필요!**
 
@@ -74,7 +74,7 @@
 
 실패 시 401(Unauthorized) 응답 리턴. 
 
-## GET `/profiles/<uuid>/`
+## GET `/profiles/<username>/`
 
 프로필 상세 조회 기능  
 **본인 프로필만 조회 가능**
@@ -105,7 +105,7 @@
 - 401 : 인증 헤더 자체가 없는 경우
 - 403 : 인증 헤더가 존재하지만, 로그인 된 유저와 다른 경우 (본인 프로필만 조회 가능)
 
-## PUT `/profiles/`
+## PUT `/profiles/<username>/`
 
 프로필 변경  
 변경할 수 있는 항목: 닉네임, 프로필 사진  
