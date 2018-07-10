@@ -6,7 +6,7 @@
 
 1.  [GET `/profiles/`]()
 2.  [GET `/profiles/<username>/`]()
-3.  [PUT `/profiles/<username>/`]()
+3.  [POST `/profiles/`]()
 
 상기 URL로 보내는 모든 요청은 **인증 헤더(`Authorization`) 필요!**
 
@@ -105,7 +105,7 @@
 - 401 : 인증 헤더 자체가 없는 경우
 - 403 : 인증 헤더가 존재하지만, 로그인 된 유저와 다른 경우 (본인 프로필만 조회 가능)
 
-## PUT `/profiles/<username>/`
+## POST `/profiles/`
 
 프로필 변경  
 변경할 수 있는 항목: 닉네임, 프로필 사진  
