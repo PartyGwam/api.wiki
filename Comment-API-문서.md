@@ -2,13 +2,13 @@
 
 ## 목차
 
-- [GET `/parties/<slug>/comments/`]()
-- [POST `/parties/<slug>/comments/`]()
-- [GET `/parties/<slug>/comments/<slug>/`]()
-- [PUT `/parties/<slug>/comments/<slug>/`]()
-- [DELETE `/parties/<slug>/comments/<slug>/`]()
+- [GET `/parties/<party_slug>/comments/`]()
+- [POST `/parties/<party_slug>/comments/`]()
+- [GET `/parties/<party_slug>/comments/<slug>/`]()
+- [PUT `/parties/<party_slug>/comments/<slug>/`]()
+- [DELETE `/parties/<party_slug>/comments/<slug>/`]()
 
-## GET `/parties/<slug>/comments/`
+## GET `/parties/<party_slug>/comments/`
 
 한 파티의 댓글 전체 조회
 
@@ -63,7 +63,7 @@
 - 인증 토큰이 없는 경우 401 응답 리턴
 - 댓글이 없는 경우 404 응답 리턴
 
-## POST `/parties/<slug>/comments/`
+## POST `/parties/<party_slug>/comments/`
 
 파티에 댓글 작성
 
@@ -99,7 +99,7 @@
 - 401 : 인증 토큰이 없는 경우
 - 403 : 파티에 참여하지 않았는데 댓글을 작성하려 하는 경우
 
-## GET `/parties/<slug>/comments/<slug>/`
+## GET `/parties/<party_slug>/comments/<slug>/`
 
 한 파티의 댓글 중 특정한 댓글 조회
 
@@ -130,7 +130,7 @@
 인증 토큰이 없는 경우 401 응답을 리턴.  
 해당 라벨의 댓글이나 파티가 존재하지 않는 경우 404 응답을 리턴.
 
-## PUT `/parties/<slug>/comments/<slug>/`
+## PUT `/parties/<party_slug>/comments/<slug>/`
 
 댓글 수정
 
@@ -163,7 +163,7 @@
 - 401 : 인증 토큰이 없는 경우
 - 403 : 현재 로그인된 유저가 댓글 작성자가 아닌 경우
 
-## DELETE `/parties/<slug>/comments/<slug>/`
+## DELETE `/parties/<party_slug>/comments/<slug>/`
 
 댓글 삭제
 
